@@ -36,10 +36,11 @@ export default function HeroSection({ onStartJourney }: HeroSectionProps) {
       filter: 'blur(0px)',
       transition: {
         duration: 0.8,
-        ease: 'easeOut',
+        ease: 'easeOut' as const,
       },
     },
   };
+
 
   return (
     <section className="relative min-h-screen w-full flex flex-col items-center justify-center overflow-hidden px-6 text-center select-none">
