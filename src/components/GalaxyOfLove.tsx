@@ -19,6 +19,7 @@ const GalaxyOfLoveImpl = dynamic(() => import('./GalaxyOfLoveImpl'), {
   ),
 });
 
+
 export default function GalaxyOfLove() {
   return <GalaxyOfLoveImpl />;
 }
